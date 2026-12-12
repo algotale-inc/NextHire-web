@@ -7,6 +7,7 @@ on:
   repository_dispatch:
     types: [sanity-content-update]
 
+  workflow_dispatch: {}
 permissions:
   id-token: write   # OIDC token for AWS
   contents: read
